@@ -26,7 +26,7 @@ This project uses background subtraction and contour detection to identify movin
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/object-detection.git
+git clone https://github.com/abhi0626-kr/object-detection.git
 cd object-detection
 ```
 
