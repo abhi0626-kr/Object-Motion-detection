@@ -26,8 +26,8 @@ This project uses background subtraction and contour detection to identify movin
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/abhi0626-kr/object-detection.git
-cd object-detection
+git clone https://github.com/abhi0626-kr/Object-Motion-detection.git
+cd Object-Motion-detection
 ```
 
 2. Install required packages:
@@ -39,7 +39,7 @@ pip install opencv-python imutils
 
 Run the motion detection system:
 ```bash
-python OD.py
+python object-detection.py
 ```
 
 ### Controls
